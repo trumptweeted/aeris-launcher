@@ -1,6 +1,6 @@
 # Aero Launcher
 
-Aero is a Minecraft: Java Edition launcher for Windows. It is in development.
+Aeris is a Minecraft: Java Edition launcher for Windows. It is in development.
 
 ## Features
 - Sign in with your own Microsoft account
